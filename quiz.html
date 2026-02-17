@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genetic Disorders - Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Quiz Time!</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="genes.html">Genes</a></li>
+            <li><a href="chromosomes.html">Chromosomes</a></li>
+            <li><a href="cell-division.html">Cell Division</a></li>
+            <li><a href="genetic-disorders.html">Genetic Disorders</a></li>
+            <li><a href="causes-problems.html">Causes & Problems</a></li>
+            <li><a href="prevention-medication.html">Prevention & Medication</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h2>Test Your Knowledge</h2>
+        <form id="quiz-form">
+            <div class="quiz-question">
+                <p>1. What are genes?</p>
+                <label><input type="radio" name="q1" value="a"> Tiny animals</label><br>
+                <label><input type="radio" name="q1" value="b"> Parts of DNA with instructions</label><br>
+                <label><input type="radio" name="q1" value="c"> Food for cells</label>
+            </div>
+            <div class="quiz-question">
+                <p>2. How many pairs of chromosomes do humans have?</p>
+                <label><input type="radio" name="q2" value="a"> 23</label><br>
+                <label><input type="radio" name="q2" value="b"> 46</label><br>
+                <label><input type="radio" name="q2" value="c"> 100</label>
+            </div>
+            <div class="quiz-question">
+                <p>3. What is meiosis for?</p>
+                <label><input type="radio" name="q3" value="a"> Eating</label><br>
+                <label><input type="radio" name="q3" value="b"> Growing hair</label><br>
+                <label><input type="radio" name="q3" value="c"> Making reproductive cells</label>
+            </div>
+            <div class="quiz-question">
+                <p>4. What causes Down syndrome?</p>
+                <label><input type="radio" name="q4" value="a"> Too much sugar</label><br>
+                <label><input type="radio" name="q4" value="b"> Extra chromosome</label><br>
+                <label><input type="radio" name="q4" value="c"> Broken bones</label>
+            </div>
+            <div class="quiz-question">
+                <p>5. How can we prevent some genetic disorders?</p>
+                <label><input type="radio" name="q5" value="a"> Genetic counseling</label><br>
+                <label><input type="radio" name="q5" value="b"> Playing games</label><br>
+                <label><input type="radio" name="q5" value="c"> Eating ice cream</label>
+            </div>
+            <button type="button" onclick="checkQuiz()">Submit Quiz</button>
+        </form>
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
